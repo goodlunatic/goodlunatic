@@ -36,6 +36,7 @@
 
 ## Recent Posts on My [Blog](https://goodlunatic.github.io/)
 <!-- BLOG-POST-LIST:START -->
+- [2026-11-02 20:31:15 LLM for Security](https://goodlunatic.github.io/posts/d886df1/)
 - [2026-05-26 10:57:42 使用Kali-Linux和外置网卡捕获并爆破WPA2握手包](https://goodlunatic.github.io/posts/64b0fb7/)
 - [2026-05-20 10:42:39 使用 USRP 设备搭建 5G-NR 基站](https://goodlunatic.github.io/posts/6c27bdd/)
 - [2026-05-20 09:10:58 CTF-Misc &quot;雅&quot;题共赏](https://goodlunatic.github.io/posts/d0736a7/)
@@ -44,5 +45,4 @@
 - [2026-04-01 09:20:11 星球朋友们问的一些来路不明的题](https://goodlunatic.github.io/posts/bb1da35/)
 - [2026-04-01 09:10:17 [持续更新] CTF-Misc Guide](https://goodlunatic.github.io/posts/1ad9200/)
 - [2026-03-30 09:37:04 2026 楚慧杯湖北省网络与数据安全实践能力竞赛 Misc Writeup](https://goodlunatic.github.io/posts/59dcb62/)
-- [2026-01-15 21:46:22 CTF-Reverse刷题记录](https://goodlunatic.github.io/posts/b7a1d1b/)
-- [2026-01-12 10:22:38 [持续更新] 记录各种app关闭广告和推荐的方法](https://goodlunatic.github.io/posts/911b6a0/)<!-- BLOG-POST-LIST:END -->
+- [2026-01-15 21:46:22 CTF-Reverse刷题记录](https://goodlunatic.github.io/posts/b7a1d1b/)<!-- BLOG-POST-LIST:END -->
